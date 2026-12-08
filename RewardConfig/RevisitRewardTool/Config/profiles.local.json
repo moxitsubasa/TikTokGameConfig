@@ -1,0 +1,21 @@
+{
+  "TikTokTest": {
+    "profile_name": "TikTokTest",
+    "client_key": "11111111",
+    "client_secret": "22222222222",
+    "revisit_education": {
+      "reward_scene": "REVISIT_EDUCATION",
+      "status": "PREVIEW",
+      "reward_name": "Coins",
+      "reward_amount": "100",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/TikTokSDK_RewardIcon.png"
+    },
+    "add_to_desktop": {
+      "reward_scene": "ADD_TO_DESKTOP",
+      "status": "PREVIEW",
+      "reward_name": "Coins",
+      "reward_amount": "100",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/TikTokSDK_RewardIcon.png"
+    }
+  }
+}

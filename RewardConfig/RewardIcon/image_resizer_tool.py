@@ -44,8 +44,8 @@ SCALE_MODE_LABELS: Dict[str, str] = {
 LABEL_TO_SCALE_MODE: Dict[str, str] = {v: k for k, v in SCALE_MODE_LABELS.items()}  # 中文展示名到缩放模式代码的映射
 
 FORMAT_LABELS: Dict[str, str] = {
+    FORMAT_PNG: "统一转为 PNG（默认）",
     FORMAT_KEEP: "保持原格式",
-    FORMAT_PNG: "统一转为 PNG",
 }  # 输出格式策略代码到中文展示名的映射
 
 LABEL_TO_FORMAT: Dict[str, str] = {v: k for k, v in FORMAT_LABELS.items()}  # 中文展示名到输出格式策略代码的映射
@@ -111,7 +111,7 @@ class ImageResizerView(ttk.Frame):
         self.width_var = tk.StringVar(value=str(DEFAULT_TARGET_WIDTH))  # 目标宽度输入变量
         self.height_var = tk.StringVar(value=str(DEFAULT_TARGET_HEIGHT))  # 目标高度输入变量
         self.mode_var = tk.StringVar(value=SCALE_MODE_LABELS[MODE_CONTAIN])  # 缩放模式下拉框变量
-        self.format_var = tk.StringVar(value=FORMAT_LABELS[FORMAT_KEEP])  # 输出格式下拉框变量
+        self.format_var = tk.StringVar(value=FORMAT_LABELS[FORMAT_PNG])  # 输出格式下拉框变量（默认转为 PNG）
         self.overwrite_var = tk.BooleanVar(value=True)  # 是否覆盖原图开关变量
         self.output_dir_var = tk.StringVar(value="resized")  # 非覆盖模式输出子目录变量
         self.recursive_var = tk.BooleanVar(value=False)  # 是否扫描子目录开关变量
@@ -200,7 +200,7 @@ class ImageResizerView(ttk.Frame):
         """
         构建分辨率目标尺寸、缩放模式与输出选项配置区
         """
-        frame = ttk.LabelFrame(self, text="2. 分辨率与输出设置（默认 180×180 px，小了放大、大了缩小）", padding=8)
+        frame = ttk.LabelFrame(self, text="2. 分辨率与输出设置（默认 180×180 px、转为 PNG，小了放大、大了缩小）", padding=8)
         frame.grid(row=1, column=0, sticky="ew", pady=(0, 8))
         frame.columnconfigure(5, weight=1)
 
@@ -392,7 +392,7 @@ class ImageResizerView(ttk.Frame):
             target_width=width,
             target_height=height,
             scale_mode=LABEL_TO_SCALE_MODE.get(self.mode_var.get(), MODE_CONTAIN),
-            output_format=LABEL_TO_FORMAT.get(self.format_var.get(), FORMAT_KEEP),
+            output_format=LABEL_TO_FORMAT.get(self.format_var.get(), FORMAT_PNG),
             overwrite=bool(self.overwrite_var.get()),
             output_dir_name=self.output_dir_var.get().strip() or "resized",
             recursive=bool(self.recursive_var.get()),
@@ -416,7 +416,7 @@ class ImageResizerView(ttk.Frame):
             target_width=width,
             target_height=height,
             scale_mode=LABEL_TO_SCALE_MODE.get(self.mode_var.get(), MODE_CONTAIN),
-            output_format=LABEL_TO_FORMAT.get(self.format_var.get(), FORMAT_KEEP),
+            output_format=LABEL_TO_FORMAT.get(self.format_var.get(), FORMAT_PNG),
             overwrite=bool(self.overwrite_var.get()),
             output_dir_name=self.output_dir_var.get().strip() or "resized",
             recursive=bool(self.recursive_var.get()),
@@ -855,9 +855,9 @@ def build_argument_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--format",
         dest="output_format",
-        choices=[FORMAT_KEEP, FORMAT_PNG],
+        choices=[FORMAT_PNG, FORMAT_KEEP],
         default=None,
-        help="输出格式：keep(保持原格式，默认) / png(统一转为PNG)",
+        help="输出格式：png(统一转为PNG，默认) / keep(保持原格式)",
     )
     parser.add_argument("--out", default=None, help="非覆盖模式下的输出目录路径或子目录名（指定后不覆盖原图）")
     parser.add_argument("--recursive", action="store_true", help="扫描目录时递归包含子目录")
@@ -882,7 +882,7 @@ def run_cli_mode(args: argparse.Namespace) -> int:
         target_width=args.width if args.width is not None else DEFAULT_TARGET_WIDTH,
         target_height=args.height if args.height is not None else DEFAULT_TARGET_HEIGHT,
         scale_mode=args.mode if args.mode is not None else MODE_CONTAIN,
-        output_format=args.output_format if args.output_format is not None else FORMAT_KEEP,
+        output_format=args.output_format if args.output_format is not None else FORMAT_PNG,
         overwrite=(args.out is None),
         output_dir_name=args.out if args.out is not None else "resized",
         recursive=bool(args.recursive),

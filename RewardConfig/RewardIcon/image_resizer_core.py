@@ -54,7 +54,7 @@ class ResizeOptionInfo:
     target_width: int = DEFAULT_TARGET_WIDTH  # 目标宽度（像素）
     target_height: int = DEFAULT_TARGET_HEIGHT  # 目标高度（像素）
     scale_mode: str = MODE_CONTAIN  # 缩放模式（contain / stretch / cover）
-    output_format: str = FORMAT_KEEP  # 输出格式策略（keep / png）
+    output_format: str = FORMAT_PNG  # 输出格式策略（png / keep，默认统一转为 PNG）
     overwrite: bool = True  # 是否直接覆盖原图
     output_dir_name: str = "resized"  # 非覆盖模式下的输出子目录名或绝对路径
     recursive: bool = False  # 扫描目录时是否包含子目录
