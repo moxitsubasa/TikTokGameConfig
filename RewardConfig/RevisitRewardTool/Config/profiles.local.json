@@ -17,5 +17,43 @@
       "reward_amount": "100",
       "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/TikTokSDK_RewardIcon.png"
     }
+  },
+  "Canyon Jet Stunt": {
+    "profile_name": "Canyon Jet Stunt",
+    "client_key": "mgcbqwh45cca4xj0",
+    "client_secret": "z4hPdpC5ULsnMtIVEtvHZ5zCf611mV3Y",
+    "revisit_education": {
+      "reward_scene": "REVISIT_EDUCATION",
+      "status": "ENABLED",
+      "reward_name": "Fuel Cans",
+      "reward_amount": "5",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Canyon%20Jet%20Stunt_RewardIcon.png"
+    },
+    "add_to_desktop": {
+      "reward_scene": "ADD_TO_DESKTOP",
+      "status": "ENABLED",
+      "reward_name": "Fuel Cans",
+      "reward_amount": "5",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Canyon%20Jet%20Stunt_RewardIcon.png"
+    }
+  },
+  "Balloon Pierce 30": {
+    "profile_name": "Balloon Pierce 30",
+    "client_key": "mg94kl538y8o8qwp",
+    "client_secret": "6H5OkEGWBIEaQKM1JBk7GioCNafaQJ79",
+    "revisit_education": {
+      "reward_scene": "REVISIT_EDUCATION",
+      "status": "ENABLED",
+      "reward_name": "Stars",
+      "reward_amount": "100",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Balloon%20Pierce%2030_RewardIcon.png"
+    },
+    "add_to_desktop": {
+      "reward_scene": "ADD_TO_DESKTOP",
+      "status": "ENABLED",
+      "reward_name": "Stars",
+      "reward_amount": "100",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Balloon%20Pierce%2030_RewardIcon.png"
+    }
   }
 }
