@@ -55,5 +55,62 @@
       "reward_amount": "100",
       "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Balloon%20Pierce%2030_RewardIcon.png"
     }
+  },
+  "Raise the Wall": {
+    "profile_name": "Raise the Wall",
+    "client_key": "mgukudcz9eo18lf1",
+    "client_secret": "2x2qYyfwYbuz653aXD7F2JGunVKCyagh",
+    "revisit_education": {
+      "reward_scene": "REVISIT_EDUCATION",
+      "status": "ENABLED",
+      "reward_name": "Gems",
+      "reward_amount": "50",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Raise%20the%20Wall_RewardIcon.png"
+    },
+    "add_to_desktop": {
+      "reward_scene": "ADD_TO_DESKTOP",
+      "status": "ENABLED",
+      "reward_name": "Gems",
+      "reward_amount": "50",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Raise%20the%20Wall_RewardIcon.png"
+    }
+  },
+  "Ant front": {
+    "profile_name": "Ant front",
+    "client_key": "mgzopykvglavstsh",
+    "client_secret": "Y67HBmmZA9gM1dtua1QD216xc0KIasaI",
+    "revisit_education": {
+      "reward_scene": "REVISIT_EDUCATION",
+      "status": "ENABLED",
+      "reward_name": "Amber",
+      "reward_amount": "50",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Ant%20front_RewardIcon.png"
+    },
+    "add_to_desktop": {
+      "reward_scene": "ADD_TO_DESKTOP",
+      "status": "ENABLED",
+      "reward_name": "Amber",
+      "reward_amount": "50",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Ant%20front_RewardIcon.png"
+    }
+  },
+  "Squad Hold": {
+    "profile_name": "Squad Hold",
+    "client_key": "mgjpf2173x82o5n8",
+    "client_secret": "v93lronl8SKGBtxH1EVEssvF5NlGSEGa",
+    "revisit_education": {
+      "reward_scene": "REVISIT_EDUCATION",
+      "status": "ENABLED",
+      "reward_name": "Gems",
+      "reward_amount": "50",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Squad%20Hold_RewardIcon.png"
+    },
+    "add_to_desktop": {
+      "reward_scene": "ADD_TO_DESKTOP",
+      "status": "ENABLED",
+      "reward_name": "Gems",
+      "reward_amount": "50",
+      "reward_icon_url": "https://raw.githubusercontent.com/moxitsubasa/TikTokGameConfig/main/RewardConfig/RewardIcon/icon/Squad%20Hold_RewardIcon.png"
+    }
   }
 }
